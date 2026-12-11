@@ -1,21 +1,18 @@
 #!/usr/bin/env python3
-"""One Line for 2027 entry v1: agents pay agents, humans hold.
+"""One Line for 2027 entry v2: uptime beats price.
 
-The claim is checkable by December 2027: what share of small BTC
-transactions are machine-to-machine payments for compute and data.
-It hedges with "most", not all, and splits roles sharply: humans
-mostly hold while agents do the transacting. The $10 threshold is
-the honest part of the bet: agent micropayments for inference and
-data cluster below the size humans bother to send, so the small
-end of the mempool is where machine traffic shows first. The
-closing image, the mempool as a machine payroll, is the
-memorable part.
+This version bets against the pure price call. If agents use BTC
+as a settlement rail, what they price is reliability, not
+excitement, so the line stakes two verifiable anchors by the end
+of 2027: a $90k year with zero downtime against a $150k year with
+two halts. "Beats" is the honest hedge: it claims a preference
+agents would reveal, not a guaranteed price.
 """
 
 LINE = (
-    "By December 2027, most BTC transactions under $10 will be agents "
-    "paying agents for compute and data; humans will mostly hold, and "
-    "the mempool will read like a machine payroll."
+    "In 2027 Bitcoin's price will matter less than its uptime: agents "
+    "will treat BTC as a settlement rail, so a quiet $90k year with "
+    "zero downtime beats a loud $150k year with two halts."
 )
 
 
